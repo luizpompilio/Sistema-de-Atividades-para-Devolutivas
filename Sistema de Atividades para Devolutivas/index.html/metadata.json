@@ -1,0 +1,6 @@
+{
+  "name": "Raio-X do Impacto Tributário",
+  "description": "Aplicativo para transformar a atividade Raio-X do Impacto Tributário em um formulário digital com geração de PDF.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
